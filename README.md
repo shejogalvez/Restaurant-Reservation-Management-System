@@ -9,3 +9,6 @@ To design and implement a relational database using MS SQL that supports the res
 
 ## **Database Entity Relationship Model Diagram**:
 ![ER Diagram](./Restaurant_ERD.png)
+
+## **Creation Scripts**
+The Tables creation scripts start with DROP TABLE IF EXISTS to be able to run the scripts without failing, there is no CREATE TABLE IF EXISTS syntax in MSSQL so this was the best I came up with, INT were chosen for ID's as are simpler to work with and more efficient, decimals seems to be better for money fields and 9 of precision seems to be enough and saves 4 bytes for each row, only simple constraints like Foreign Key, unique email and non-negative values were implemented

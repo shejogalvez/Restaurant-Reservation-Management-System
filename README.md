@@ -12,3 +12,8 @@ To design and implement a relational database using MS SQL that supports the res
 
 ## **Creation Scripts**
 The Tables creation scripts start with DROP TABLE IF EXISTS to be able to run the scripts without failing, there is no CREATE TABLE IF EXISTS syntax in MSSQL so this was the best I came up with, INT were chosen for ID's as are simpler to work with and more efficient, decimals seems to be better for money fields and 9 of precision seems to be enough and saves 4 bytes for each row, only simple constraints like Foreign Key, unique email and non-negative values were implemented
+
+## **Seeding Scripts**
+For seeding the data tables a script was created that works by declaring the number of each entity in the top of the script, while loops are used as were the simplest to implement and synergies well with random functions, the drawback is that is considerably slower than other approaches, but with not too big values is a good choice.
+My First approach was to just use random valid values for foreign keys in each table but that resulted in anomalies and inconsistencies in the data, so for some tables extra checks were needed when seeding the table, also for some initial values some errors can occur like, trying to add an order but the restaurant doesn't have menu-items or tables, but with the values provided by the exercise this cases are extremely unlikely.
+

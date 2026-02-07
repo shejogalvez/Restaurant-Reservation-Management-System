@@ -26,3 +26,4 @@ Views and stored procedures scripts creates the DB Object and also run it with s
 2. 02_ManagerEmployees: Also a simple where clause to match Position value of Employee with "Manager".
 3. 03_OrdersAndMenuItems: Do a join between Orders and MenuItems.
 4. 04_OrderedMenuItems: Do a double join using the OrderItems table as proxy to get data from both tables Order and items, where Order.ReservationId matches.
+5. 05_AverageOrderAmount: Calculate aggregated value for all Orders that matches given EmployeeId.

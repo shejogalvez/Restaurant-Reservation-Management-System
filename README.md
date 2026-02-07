@@ -23,3 +23,4 @@ Queries that asked results for a specific "x", first I thought to create functio
 Views and stored procedures scripts creates the DB Object and also run it with some parameters if are required.
 
 1. 01_CustomerReservations: A simple where clause to match the specified CustomerId.
+2. 02_ManagerEmployees: Also a simple where clause to match Position value of Employee with "Manager".

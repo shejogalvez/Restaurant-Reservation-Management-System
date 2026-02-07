@@ -28,3 +28,4 @@ Views and stored procedures scripts creates the DB Object and also run it with s
 4. 04_OrderedMenuItems: Do a double join using the OrderItems table as proxy to get data from both tables Order and items, where Order.ReservationId matches.
 5. 05_AverageOrderAmount: Calculate aggregated value for all Orders that matches given EmployeeId.
 6. 06_ReservationsReport: Use two joins to extract data from Reservations, Restaurants and Customers, change the name of phone numbers to differentiate between customers and restaurants.
+7. 07_EmployeesDetails: Kind of a simpler version of the last view since it only shows information from two tables, so I used a join.

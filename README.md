@@ -30,3 +30,4 @@ Views and stored procedures scripts creates the DB Object and also run it with s
 6. 06_ReservationsReport: Use two joins to extract data from Reservations, Restaurants and Customers, change the name of phone numbers to differentiate between customers and restaurants.
 7. 07_EmployeesDetails: Kind of a simpler version of the last view since it only shows information from two tables, so I used a join.
 8. 08_ReservationsOrders: Use a CTE to retrieve the number of orders for each reservation, and do a left join with the CTE to include the reservations that don't have any orders, use `COALESCE` to transform null to 0 when joining.
+9. 09_RestaurantRank: Use similar tactic to obtain the number of reservations for each restaurants, but now use the value to rank every restaurant.

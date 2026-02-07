@@ -25,3 +25,4 @@ Views and stored procedures scripts creates the DB Object and also run it with s
 1. 01_CustomerReservations: A simple where clause to match the specified CustomerId.
 2. 02_ManagerEmployees: Also a simple where clause to match Position value of Employee with "Manager".
 3. 03_OrdersAndMenuItems: Do a join between Orders and MenuItems.
+4. 04_OrderedMenuItems: Do a double join using the OrderItems table as proxy to get data from both tables Order and items, where Order.ReservationId matches.

@@ -21,3 +21,5 @@ My First approach was to just use random valid values for foreign keys in each t
 Queries that asked results for a specific "x", first I thought to create functions that accepted a parameter "x" but after seeing that other requirements asked specifically to create functions I just declared the specific "x" with some value as a local variable.
 
 Views and stored procedures scripts creates the DB Object and also run it with some parameters if are required.
+
+1. 01_CustomerReservations: A simple where clause to match the specified CustomerId.
